@@ -23,7 +23,7 @@ I take responsibility for the final answers submitted in this assignment. My fin
 | design | uncached input tokens | cached tokens | output tokens | cost of one invoice | cost per night | cost per year |
 |---|---|---|---|---|---|---|
 | agent |4066|14686|1070|0.0108846|19.592282|7151.182|
-| workflow |1997|3304|450|0.0045774|3007.3518|8.23932|
+| workflow |1997|3304|450|0.0045774|8.23932|3007.3518|
 
 ### 1c. Success on the test invoices
 
